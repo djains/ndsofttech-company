@@ -1,0 +1,58 @@
+[
+  {
+    "day": 1,
+    "rewardType": "free",
+    "tokenAmount": 0.10,
+    "nftCount": 0,
+    "description": "Day 1 - Tokens only",
+    "sortOrder": 1
+  },
+  {
+    "day": 2,
+    "rewardType": "free",
+    "tokenAmount": 0.20,
+    "nftCount": 0,
+    "description": "Day 2 - Tokens only",
+    "sortOrder": 2
+  },
+  {
+    "day": 3,
+    "rewardType": "free",
+    "tokenAmount": 0.30,
+    "nftCount": 0,
+    "description": "Day 3 - Tokens only",
+    "sortOrder": 3
+  },
+  {
+    "day": 4,
+    "rewardType": "free",
+    "tokenAmount": 0.40,
+    "nftCount": 0,
+    "description": "Day 4 - Tokens only",
+    "sortOrder": 4
+  },
+  {
+    "day": 5,
+    "rewardType": "free",
+    "tokenAmount": 0.50,
+    "nftCount": 0,
+    "description": "Day 5 - Tokens only",
+    "sortOrder": 5
+  },
+  {
+    "day": 6,
+    "rewardType": "free",
+    "tokenAmount": 0.60,
+    "nftCount": 0,
+    "description": "Day 6 - Tokens only",
+    "sortOrder": 6
+  },
+  {
+    "day": 7,
+    "rewardType": "free",
+    "tokenAmount": 1,
+    "nftCount": 1,
+    "description": "Day 7 - Grand reward with tokens + 1 NFT",
+    "sortOrder": 7
+  }
+]

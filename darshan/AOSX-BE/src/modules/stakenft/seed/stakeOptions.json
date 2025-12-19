@@ -1,0 +1,11 @@
+[
+  { "id": "1h", "label": "1 Hour", "durationSec": 3600, "apy": 0.10 },
+  { "id": "2h", "label": "2 Hours", "durationSec": 7200, "apy": 0.12 },
+  { "id": "4h", "label": "4 Hours", "durationSec": 14400, "apy": 0.14 },
+  { "id": "8h", "label": "8 Hours", "durationSec": 28800, "apy": 0.16 },
+  { "id": "1d", "label": "1 Day", "durationSec": 86400, "apy": 0.18 },
+  { "id": "1w", "label": "1 Week", "durationSec": 604800, "apy": 0.20 },
+  { "id": "1m", "label": "1 Month", "durationSec": 2592000, "apy": 0.22 },
+  { "id": "6m", "label": "6 Months", "durationSec": 15552000, "apy": 0.25 },
+  { "id": "1y", "label": "1 Year", "durationSec": 31536000, "apy": 0.30 }
+]

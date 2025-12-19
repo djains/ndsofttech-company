@@ -1,0 +1,10 @@
+
+package-lock.json
+.env
+
+# node.js
+#
+node_modules/
+npm-debug.log
+yarn-error.log
+settings.json

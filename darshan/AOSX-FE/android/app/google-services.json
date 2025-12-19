@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "310116730134",
+    "project_id": "aosx-2ce92",
+    "storage_bucket": "aosx-2ce92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310116730134:android:198610a5017b26f6d87c37",
+        "android_client_info": {
+          "package_name": "com.ageofswords"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "310116730134-cvh7pb5141gsg1ncv0ek52kan8ortkdb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ageofswords",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "310116730134-vfpgpi5pgoitinf55kq0pp9fdn66nv2h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ageofswords",
+            "certificate_hash": "de88eb1e8f7fa3108c1fd5b05a9dfa33547ac70f"
+          }
+        },
+        {
+          "client_id": "310116730134-3ia6r358p5lsfrf0e4qdcqn3mbgj3sng.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMlUp4qB4dIyeLdwsAWdVJUUpoMZ5uUDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "310116730134-3ia6r358p5lsfrf0e4qdcqn3mbgj3sng.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

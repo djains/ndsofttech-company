@@ -1,0 +1,721 @@
+/* Premium Leaderboard Animations */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.6);
+  }
+}
+
+.dark .glow-animation {
+  animation: glowDark 2s ease-in-out infinite;
+}
+
+@keyframes glowDark {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+
+.glow-animation {
+  animation: glow 2s ease-in-out infinite;
+}
+
+.sparkle-animation {
+  animation: sparkle 1.5s ease-in-out infinite;
+}
+
+.slide-in-up {
+  animation: slideInUp 0.6s ease-out forwards;
+}
+
+.fade-in-scale {
+  animation: fadeInScale 0.5s ease-out forwards;
+}
+
+/* Staggered animations */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+/* Premium gradient backgrounds */
+.premium-bg-gold {
+  background: linear-gradient(135deg, #ffd700 0%, #ffb347 50%, #ff8c00 100%);
+}
+
+.premium-bg-silver {
+  background: linear-gradient(135deg, #c0c0c0 0%, #a8a8a8 50%, #808080 100%);
+}
+
+.premium-bg-bronze {
+  background: linear-gradient(135deg, #cd7f32 0%, #b8860b 50%, #8b4513 100%);
+}
+
+/* Mystical particle effects */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(59, 130, 246, 0.8);
+  border-radius: 50%;
+  pointer-events: none;
+  transition: background-color 0.3s ease;
+}
+
+.dark .particle {
+  background: rgba(255, 215, 0, 0.8);
+}
+
+.particle-1 {
+  top: 10%;
+  left: 20%;
+  animation: sparkle 2s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.particle-2 {
+  top: 30%;
+  right: 15%;
+  animation: sparkle 2s ease-in-out infinite;
+  animation-delay: 0.7s;
+}
+
+.particle-3 {
+  bottom: 20%;
+  left: 10%;
+  animation: sparkle 2s ease-in-out infinite;
+  animation-delay: 1.4s;
+}
+
+.particle-4 {
+  top: 60%;
+  right: 30%;
+  animation: sparkle 2s ease-in-out infinite;
+  animation-delay: 0.3s;
+}
+
+.particle-5 {
+  bottom: 40%;
+  left: 70%;
+  animation: sparkle 2s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+/* Premium hover effects */
+.premium-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-hover:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Glowing text effect */
+.glow-text {
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5),
+               0 0 20px rgba(59, 130, 246, 0.3),
+               0 0 30px rgba(59, 130, 246, 0.2);
+}
+
+.dark .glow-text {
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5),
+               0 0 20px rgba(255, 215, 0, 0.3),
+               0 0 30px rgba(255, 215, 0, 0.2);
+}
+
+/* Premium border glow */
+.border-glow {
+  position: relative;
+}
+
+.border-glow::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #3b82f6, #1d4ed8, #3b82f6);
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.dark .border-glow::before {
+  background: linear-gradient(45deg, #ffd700, #ff8c00, #ffd700);
+}
+
+.border-glow:hover::before {
+  opacity: 1;
+}
+/* Enhanced Podium Container */
+.podium-container-enhanced {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 1.5rem;
+  max-width: 100%;
+  margin: 0 auto;
+  perspective: 1000px;
+}
+
+@media (min-width: 768px) {
+  .podium-container-enhanced {
+    gap: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .podium-container-enhanced {
+    gap: 4rem;
+  }
+}
+
+/* Enhanced Podium Items */
+.podium-item-enhanced {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+  transform-style: preserve-3d;
+}
+
+.podium-item-champion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+  transform-style: preserve-3d;
+  z-index: 10;
+}
+
+/* Ensure images are properly centered and scaled */
+.podium-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* Circular podium image styling */
+.circular-podium {
+  position: relative;
+  display: inline-block;
+}
+
+.circular-podium img {
+  transition: transform 0.3s ease;
+}
+
+.circular-podium:hover img {
+  transform: scale(1.05);
+}
+
+/* Enhanced glow effects for circular podiums */
+.podium-glow-gold {
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4),
+              0 0 40px rgba(255, 215, 0, 0.2);
+}
+
+.podium-glow-silver {
+  box-shadow: 0 0 15px rgba(192, 192, 192, 0.4),
+              0 0 30px rgba(192, 192, 192, 0.2);
+}
+
+.podium-glow-bronze {
+  box-shadow: 0 0 15px rgba(205, 127, 50, 0.4),
+              0 0 30px rgba(205, 127, 50, 0.2);
+}
+
+/* Responsive podium sizing */
+@media (max-width: 640px) {
+  .podium-container {
+    gap: 0.5rem;
+    padding: 0 1rem;
+  }
+}
+
+/* Center alignment for podium items */
+.podium-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0; /* Prevent flex item overflow */
+}
+
+/* Rank badge styling */
+.rank-badge {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Crown positioning for winner */
+.winner-crown {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* Enhanced Animations */
+@keyframes float-champion {
+  0%, 100% {
+    transform: translateY(0px) rotateY(0deg);
+  }
+  25% {
+    transform: translateY(-15px) rotateY(5deg);
+  }
+  50% {
+    transform: translateY(-20px) rotateY(0deg);
+  }
+  75% {
+    transform: translateY(-15px) rotateY(-5deg);
+  }
+}
+
+@keyframes pulse-gold {
+  0%, 100% {
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.6),
+                0 0 60px rgba(255, 215, 0, 0.4),
+                0 0 90px rgba(255, 215, 0, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.8),
+                0 0 80px rgba(255, 215, 0, 0.6),
+                0 0 120px rgba(255, 215, 0, 0.4);
+  }
+}
+
+@keyframes pulse-silver {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(192, 192, 192, 0.5),
+                0 0 40px rgba(192, 192, 192, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(192, 192, 192, 0.7),
+                0 0 60px rgba(192, 192, 192, 0.5);
+  }
+}
+
+@keyframes pulse-bronze {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(205, 127, 50, 0.5),
+                0 0 40px rgba(205, 127, 50, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(205, 127, 50, 0.7),
+                0 0 60px rgba(205, 127, 50, 0.5);
+  }
+}
+
+@keyframes crown-bounce {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateX(-50%) translateY(-5px) rotate(2deg);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-8px) rotate(0deg);
+  }
+  75% {
+    transform: translateX(-50%) translateY(-5px) rotate(-2deg);
+  }
+}
+
+
+
+@keyframes sparkle-enhanced {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0) rotate(0deg);
+  }
+  25% {
+    opacity: 0.5;
+    transform: scale(0.5) rotate(90deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1) rotate(180deg);
+  }
+  75% {
+    opacity: 0.5;
+    transform: scale(0.5) rotate(270deg);
+  }
+}
+
+@keyframes floating-particles {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translateY(-10px) translateX(5px);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-20px) translateX(0px);
+    opacity: 1;
+  }
+  75% {
+    transform: translateY(-10px) translateX(-5px);
+    opacity: 0.8;
+  }
+}
+
+/* Enhanced Animation Classes */
+.float-animation-champion {
+  animation: float-champion 4s ease-in-out infinite;
+}
+
+.glow-animation-gold {
+  animation: pulse-gold 2s ease-in-out infinite;
+}
+
+.pulse-silver {
+  animation: pulse-silver 2.5s ease-in-out infinite;
+}
+
+.pulse-bronze {
+  animation: pulse-bronze 2.5s ease-in-out infinite;
+}
+
+.crown-animation {
+  animation: crown-bounce 2s ease-in-out infinite;
+}
+
+.sparkle-animation-enhanced {
+  animation: sparkle-enhanced 2s ease-in-out infinite;
+}
+
+/* Enhanced Glow Effects */
+.glow-silver {
+  box-shadow: 0 0 20px rgba(192, 192, 192, 0.5);
+}
+
+.glow-bronze {
+  box-shadow: 0 0 20px rgba(205, 127, 50, 0.5);
+}
+
+
+
+/* Enhanced Podium Glow Rings */
+.podium-glow-ring-gold {
+  position: relative;
+}
+
+.podium-glow-ring-gold::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  background: conic-gradient(from 0deg, #ffd700, #ff8c00, #ffd700, #ffb347, #ffd700);
+  border-radius: 50%;
+  z-index: -1;
+  animation: victory-emission 3s ease-in-out infinite;
+  opacity: 0.6;
+}
+
+.podium-glow-ring-silver {
+  position: relative;
+}
+
+.podium-glow-ring-silver::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  background: radial-gradient(circle, rgba(192, 192, 192, 0.3) 0%, rgba(168, 168, 168, 0.15) 50%, transparent 100%);
+  border-radius: 50%;
+  z-index: -1;
+  animation: victory-emission 4s ease-in-out infinite;
+  opacity: 0.6;
+}
+
+.podium-glow-ring-bronze {
+  position: relative;
+}
+
+.podium-glow-ring-bronze::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  background: radial-gradient(circle, rgba(205, 127, 50, 0.3) 0%, rgba(184, 134, 11, 0.15) 50%, transparent 100%);
+  border-radius: 50%;
+  z-index: -1;
+  animation: victory-emission 4s ease-in-out infinite;
+  opacity: 0.6;
+}
+
+/* Enhanced Rank Badges */
+.rank-badge-enhanced {
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+.rank-badge-enhanced.gold {
+  bottom: -12px;
+}
+
+/* Enhanced Winner Crown */
+.winner-crown-enhanced {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  z-index: 20;
+  animation: crown-bounce 2s ease-in-out infinite;
+}
+
+/* Floating Particles */
+.floating-particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.particle-gold, .particle-silver, .particle-bronze {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  animation: floating-particles 3s ease-in-out infinite;
+}
+
+.particle-gold {
+  background: radial-gradient(circle, #ffd700, #ff8c00);
+}
+
+.particle-silver {
+  background: radial-gradient(circle, #c0c0c0, #a8a8a8);
+}
+
+.particle-bronze {
+  background: radial-gradient(circle, #cd7f32, #b8860b);
+}
+
+.floating-particles .particle-1 {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floating-particles .particle-2 {
+  top: 30%;
+  right: 15%;
+  animation-delay: 1s;
+}
+
+.floating-particles .particle-3 {
+  bottom: 30%;
+  left: 20%;
+  animation-delay: 2s;
+}
+
+.floating-particles .particle-4 {
+  top: 60%;
+  right: 10%;
+  animation-delay: 0.5s;
+}
+
+.floating-particles .particle-5 {
+  bottom: 20%;
+  right: 25%;
+  animation-delay: 1.5s;
+}
+
+
+
+/* Enhanced Cards */
+.enhanced-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.enhanced-card.champion {
+  transform: scale(1.05);
+}
+
+.enhanced-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.enhanced-card:hover::before {
+  left: 100%;
+}
+
+/* Champion Background Pattern */
+.champion-bg-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(circle at 20% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+                    radial-gradient(circle at 80% 80%, rgba(255, 140, 0, 0.1) 0%, transparent 50%),
+                    radial-gradient(circle at 40% 60%, rgba(255, 179, 71, 0.1) 0%, transparent 50%);
+  z-index: 1;
+}
+
+/* Enhanced Hover Effects */
+.premium-hover-enhanced {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-hover-enhanced:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+.premium-hover-champion {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-hover-champion:hover {
+  transform: translateY(-12px) scale(1.08);
+}
+
+/* Enhanced Border Glow */
+.border-glow-enhanced {
+  position: relative;
+}
+
+.border-glow-enhanced::before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  background: linear-gradient(45deg, #ffd700, #ff8c00, #ffd700, #ffb347, #ffd700);
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: victory-emission 3s ease-in-out infinite;
+}
+
+.border-glow-enhanced:hover::before {
+  opacity: 0.8;
+}
+
+/* Champion Title */
+.champion-title {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+
+
+/* Responsive Enhancements */
+@media (max-width: 640px) {
+  .podium-container-enhanced {
+    gap: 1rem;
+    padding: 0 0.5rem;
+  }
+  
+  .enhanced-card.champion {
+    transform: scale(1.02);
+  }
+  
+  .premium-hover-champion:hover {
+    transform: translateY(-8px) scale(1.05);
+  }
+}
+
+@media (max-width: 480px) {
+  .podium-container-enhanced {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  .podium-item-enhanced,
+  .podium-item-champion {
+    width: 100%;
+    max-width: 300px;
+  }
+}

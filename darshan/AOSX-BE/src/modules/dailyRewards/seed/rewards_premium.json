@@ -1,0 +1,58 @@
+[
+  {
+    "day": 1,
+    "rewardType": "pass",
+    "tokenAmount": 0.50,
+    "nftCount": 1,
+    "description": "Premium Day 1 - Tokens + 1 NFT",
+    "sortOrder": 1
+  },
+  {
+    "day": 2,
+    "rewardType": "pass",
+    "tokenAmount": 1,
+    "nftCount": 1,
+    "description": "Premium Day 2 - Tokens + 1 NFT",
+    "sortOrder": 2
+  },
+  {
+    "day": 3,
+    "rewardType": "pass",
+    "tokenAmount": 0.150,
+    "nftCount": 1,
+    "description": "Premium Day 3 - Tokens + 1 NFT",
+    "sortOrder": 3
+  },
+  {
+    "day": 4,
+    "rewardType": "pass",
+    "tokenAmount": 0.200,
+    "nftCount": 1,
+    "description": "Premium Day 4 - Tokens + 1 NFT",
+    "sortOrder": 4
+  },
+  {
+    "day": 5,
+    "rewardType": "pass",
+    "tokenAmount": 0.250,
+    "nftCount": 1,
+    "description": "Premium Day 5 - Tokens + 1 NFT",
+    "sortOrder": 5
+  },
+  {
+    "day": 6,
+    "rewardType": "pass",
+    "tokenAmount": 0.300,
+    "nftCount": 1,
+    "description": "Premium Day 6 - Tokens + 1 NFT",
+    "sortOrder": 6
+  },
+  {
+    "day": 7,
+    "rewardType": "pass",
+    "tokenAmount": 1,
+    "nftCount": 2,
+    "description": "Premium Day 7 - Grand reward with tokens + 2 NFTs",
+    "sortOrder": 7
+  }
+]
